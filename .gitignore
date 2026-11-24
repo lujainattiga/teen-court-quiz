@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+# The Resource Hub is deployed separately and is not part of the Render quiz service.
+links.html
+npm-debug.log*
+
+.DS_Store
